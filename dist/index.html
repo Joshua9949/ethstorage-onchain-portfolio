@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joshua — Builder · On-chain Portfolio</title>
+<meta name="description" content="Joshua, builder in Lagos. Claim Rescue, Miden private escrow and multisig, upstream contributions. This page is hosted on EthStorage via web3:// (Sepolia).">
+<style>
+:root{--bg:#0b0e14;--card:#121826;--line:#232c42;--text:#eef2ff;--muted:#9aa7c2;--accent:#6ee7b7;--accent2:#93c5fd;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(900px 500px at 15% -10%,#1d2b52 0,transparent 60%),radial-gradient(800px 450px at 95% 0,#123b2e 0,transparent 55%),var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:980px;margin:0 auto;padding:28px 20px 56px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.02em}.logo span{color:var(--accent)}
+nav .links{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+.badge{display:inline-block;margin-top:56px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--accent);background:rgba(110,231,183,.08);font-size:.85rem;font-weight:600}
+h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.05;margin:18px 0 14px}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:1.15rem;color:var(--muted);max-width:680px;margin:0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:12px 20px;border-radius:12px;font-weight:700;border:1px solid var(--line);background:var(--card);color:var(--text)}
+.btn.primary{background:var(--accent);color:#06281b;border-color:transparent}
+.btn:hover{text-decoration:none;filter:brightness(1.08)}
+h2{font-size:1.6rem;margin:56px 0 6px}
+.sub{color:var(--muted);margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.03),transparent),var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.card h3{margin:0 0 8px;font-size:1.25rem}
+.card p{color:var(--muted);margin:0 0 16px}
+.card ul{margin:0;padding-left:18px;color:var(--muted)}
+.card li{margin:6px 0;word-break:break-word}
+.proof{border:1px dashed var(--line);border-radius:var(--radius);padding:22px;background:rgba(147,197,253,.05)}
+.proof code{color:var(--accent);word-break:break-all}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.small{font-size:.9rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <div class="logo">Joshua<span>.</span></div>
+  <div class="links">
+    <a href="#work">Work</a><a href="#proofs">Proofs</a>
+    <a href="https://github.com/Joshua9949">GitHub</a>
+    <a href="https://x.com/Joshua_Akande17">X</a>
+  </div>
+</nav>
+
+<span class="badge">Hosted on EthStorage via web3:// · Sepolia</span>
+<h1>Builder in Lagos.<br><span class="grad">Proof, not promises.</span></h1>
+<p class="lede">I build real things on new chains and leave a public record: live apps, deployed contracts, testnet transactions, and upstream contributions. This page itself lives in on-chain storage — no web server behind it.</p>
+<div class="cta">
+  <a class="btn primary" href="#work">See the work</a>
+  <a class="btn" href="https://github.com/Joshua9949">GitHub ↗</a>
+  <a class="btn" href="https://x.com/Joshua_Akande17">X ↗</a>
+</div>
+
+<h2 id="work">Work</h2>
+<p class="sub">Every project below links to something you can open and check.</p>
+<div class="grid">
+
+<article class="card">
+  <span class="tag">Arc · Claim Rescue</span>
+  <h3>Claim Rescue</h3>
+  <p>A read-only finder for unclaimed airdrops and winnings. Paste an address — no wallet connect, no signing for claims — and claim only through verified official links. Includes a paid x402 Rescue Scan endpoint.</p>
+  <ul>
+    <li><a href="https://arc-studio-fea1f8fd6f3b4fc89ce6b4f2.vercel.app">Live app ↗</a></li>
+    <li><a href="https://github.com/Joshua9949/claim-rescue-x402">x402 seller repo ↗</a></li>
+    <li><a href="https://claim-rescue-x402-production.up.railway.app">x402 seller endpoint ↗</a></li>
+  </ul>
+</article>
+
+<article class="card">
+  <span class="tag">Miden · Private Escrow</span>
+  <h3>Miden Private Escrow Note</h3>
+  <p>A custom private note script: funds are claimable only by the named recipient, after the release height, with the release secret — and refundable only by the payer after the reclaim height. Live and exercised on Miden testnet.</p>
+  <ul>
+    <li><a href="https://github.com/Joshua9949/miden-private-escrow">Repo ↗</a></li>
+    <li><a href="https://testnet.midenscan.com/tx/0x63aca887ffa5696b42d3b309af7b94eddf6633f2438598cb747df66250298625">Escrow claim tx ↗</a></li>
+  </ul>
+</article>
+
+<article class="card">
+  <span class="tag">Miden · Private Multisig</span>
+  <h3>Miden Private 2-of-2 Multisig</h3>
+  <p>A private 2-of-2 multisig with Guardian acknowledgement on Miden testnet: one signature cannot execute, two signatures plus Guardian can — with signer recovery proven by wiping a signer and restoring it.</p>
+  <ul>
+    <li><a href="https://github.com/Joshua9949/miden-private-multisig">Repo ↗</a></li>
+    <li><a href="https://testnet.midenscan.com/tx/0x0256414edc3b14b5324f82f10f41aea0578067baaf4471e929955e379ddd0b3f">Threshold proof tx ↗</a></li>
+  </ul>
+</article>
+
+<article class="card">
+  <span class="tag">Open Source</span>
+  <h3>Upstream Contribution</h3>
+  <p>Contributing back to the tools I build with — including a fix to the Miden web SDK's <code>withSyncLock</code> types, found through real usage.</p>
+  <ul>
+    <li><a href="https://github.com/0xMiden/web-sdk/pull/747">0xMiden/web-sdk PR #747 ↗</a></li>
+    <li><a href="https://github.com/Joshua9949">All repos on GitHub ↗</a></li>
+  </ul>
+</article>
+
+</div>
+
+<h2 id="proofs">Proof wall</h2>
+<p class="sub">The same links, machine-readable, stored next to this page in the same FlatDirectory.</p>
+<div class="proof">
+  <p style="margin-top:0">Read <a href="proofs.md"><code>proofs.md</code></a> or <a href="proofs.json"><code>proofs.json</code></a> from this same on-chain store. If this page loaded, EthStorage served it — the files beside it are the receipts.</p>
+  <p class="small" style="margin-bottom:0">Storage: EthStorage FlatDirectory on Ethereum Sepolia (chain 11155111), accessed via the web3:// gateway (3333). Testnet only — no real funds involved.</p>
+</div>
+
+<footer>
+  <span>Built by Joshua.</span>
+  <span><a href="https://github.com/Joshua9949">github.com/Joshua9949</a> · <a href="https://x.com/Joshua_Akande17">x.com/Joshua_Akande17</a></span>
+</footer>
+</div>
+<script>
+// Progressive enhancement only: mark the hosting note when served via a w3link gateway.
+if (location.hostname.endsWith(".w3link.io")) {
+  document.querySelector(".badge").textContent = "Served from EthStorage via web3:// · " + location.hostname;
+}
+</script>
+</body>
+</html>
