@@ -19,3 +19,17 @@
 - Gateway verified: YES — HTTP 200 for /, /index.html, /proofs.md, /proofs.json on 2026-12-22. Gateway injects its web3url patch script into HTML (only difference from local file); title/links/content otherwise match.
 
 Rule: reuse this ONE FlatDirectory + wallet for all future updates. Never create a second store for this portfolio.
+
+- GitHub repo: https://github.com/Joshua9949/ethstorage-onchain-portfolio
+- X proof post (Joshua posted): https://x.com/Joshua_Akande17/status/2135399093224542617
+
+## V2 update (2026-12-22 evening, Joshua approved)
+- Updated proof wall: 8 cards (added Axiom/OpenVM winner proof, Lighter devnet, LitVM LiteForge both rounds, EthStorage itself). Local dist/ replaced with v2; v1 archived in dist-v1/ and verify-v1/.
+- Upload txs (blob, same FlatDirectory 0xdE8CAee00Fc66700AA11511ed980D6d50bD8D695, Sepolia 11155111, publicnode RPC):
+  - index.html: 0xae9570ee475deab47a5677dcb8279cf44cf23d61bccd93597f7671c8010f33ee
+  - proofs.json: 0x540214e738db58296a97bfba9cf44e0f0520b5d406f5da3b47c962b4315ca371
+  - proofs.md: 0xc097ba516ca1248664369820629348fb7df1123e8d484d76c1c3a3d4be925d2b
+  - CLI cost: 0.000168225647856878 test ETH, 13.38 KB, 3 files. Default entrance already index.html (not re-set).
+- Balance: 0.0498112763252891 -> 0.0496430506774322 Sepolia ETH (spent 0.0001682256478569, $0 real).
+- Download-back (sepolia.drpc.org): all 3 files byte-identical SHA-256 vs new dist/ (index f1e6e752…, proofs.md cdfb0797…, proofs.json 847911c7…); copies in verify/.
+- Gateway verified: HTTP 200 for / (17,381 B, title "Joshua — Builder · On-chain Portfolio", OpenVM/Lighter/LitVM cards present) and /proofs.md (200, 1,979 B) on 2026-12-22. V2 is serving, not stale v1.
