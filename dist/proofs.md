@@ -6,6 +6,7 @@ via web3://. Testnet only — no real funds involved.
 
 ## Claim Rescue (Arc)
 - Live app: https://arc-studio-fea1f8fd6f3b4fc89ce6b4f2.vercel.app
+- App repo: https://github.com/Joshua9949/arc-claim-rescue-app
 - x402 seller repo: https://github.com/Joshua9949/claim-rescue-x402
 - x402 seller endpoint: https://claim-rescue-x402-production.up.railway.app
 
@@ -30,6 +31,31 @@ via web3://. Testnet only — no real funds involved.
 - Repo: https://github.com/Joshua9949/litvm-closest-second
 - Contract: 0x38f1f6665166d5b1119ee2d8fc10ca9adff9ae7f (chain 4441)
 - Proof post: https://x.com/Joshua_Akande17/status/2135431537680437564
+
+## Base Sepolia — Closest Second Wins
+- Play: https://base-closest-second.vercel.app
+- Repo: https://github.com/Joshua9949/base-closest-second
+- Contract: 0x155034772197e6af54f823fbc6a4fd7431cd7b30 (Builder Code bc_bjxb2qxl)
+
+## Base Sepolia — Claim Rescue x402 Seller
+- Endpoint: https://base-claim-rescue-x402-production.up.railway.app
+- Repo: https://github.com/Joshua9949/base-claim-rescue-x402
+- Settlement tx: https://sepolia.basescan.org/tx/0x30f38f70c69580e21f8fa6dc9d67064e97c5e06fd76d85ccaf29e955282f2e22 (Builder Code bc_bki6omsm)
+
+## Shelby — Proof Vault + Claim Rescue Evidence Locker
+- Live app: https://shelby-proof-vault.vercel.app
+- Repo: https://github.com/Joshua9949/shelby-proof-vault
+- Proof post: https://x.com/Joshua_Akande17/status/2135706685100409140
+
+## Fhenix CoFHE — Sealed Closest Second Wins (Arbitrum Sepolia)
+- Repo: https://github.com/Joshua9949/fhenix-sealed-closest-second
+- Contract: 0x10336BFdc39D93723DEDdfc5e76FD8E3cAF5E9BF
+- Settle tx: 0x1002167e50c1c722e0846d315b4f77bff7de8cff923adf86c63ff5acde2cd105
+- Proof post: https://x.com/Joshua_Akande17/status/2135739219540660725
+
+## Optimum — Stream Gateway + Measurement
+- Live measurement: https://optimum-stream-measure-production.up.railway.app/
+- Repo: https://github.com/Joshua9949/optimum-stream-measure
 
 ## EthStorage — This Portfolio
 - Repo: https://github.com/Joshua9949/ethstorage-onchain-portfolio

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Joshua — Builder · On-chain Portfolio</title>
-<meta name="description" content="Joshua, builder in Lagos. Claim Rescue, Miden, OpenVM, Lighter, LitVM and EthStorage builds, upstream contributions. This page is hosted on EthStorage via web3:// (Sepolia).">
+<meta name="description" content="Joshua, builder in Lagos. Claim Rescue, Miden, OpenVM, Lighter, LitVM, Base, Shelby, Fhenix, Optimum and EthStorage builds, upstream contributions. This page is hosted on EthStorage via web3:// (Sepolia).">
 <style>
 :root{--bg:#0b0e14;--card:#121826;--line:#232c42;--text:#eef2ff;--muted:#9aa7c2;--accent:#6ee7b7;--accent2:#93c5fd;--radius:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -67,6 +67,7 @@ footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:v
   <p>A read-only finder for unclaimed airdrops and winnings. Paste an address — no wallet connect, no signing for claims — and claim only through verified official links. Includes a paid x402 Rescue Scan endpoint.</p>
   <ul>
     <li><a href="https://arc-studio-fea1f8fd6f3b4fc89ce6b4f2.vercel.app">Live app ↗</a></li>
+    <li><a href="https://github.com/Joshua9949/arc-claim-rescue-app">App repo ↗</a></li>
     <li><a href="https://github.com/Joshua9949/claim-rescue-x402">x402 seller repo ↗</a></li>
     <li><a href="https://claim-rescue-x402-production.up.railway.app">x402 seller endpoint ↗</a></li>
   </ul>
@@ -119,6 +120,59 @@ footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:v
   <ul>
     <li><a href="https://github.com/Joshua9949/litvm-closest-second">Repo ↗</a></li>
     <li><a href="https://x.com/Joshua_Akande17/status/2135431537680437564">Proof post ↗</a></li>
+  </ul>
+</article>
+
+<article class="card">
+  <span class="tag">Base · Sepolia</span>
+  <h3>Closest Second Wins on Base</h3>
+  <p>Rebuilt for Base Denim: millisecond guesses, deadlines on the BaseTime clock, Builder Code bc_bjxb2qxl on every transaction. First Duel round settled on Base Sepolia.</p>
+  <ul>
+    <li><a href="https://base-closest-second.vercel.app">Play ↗</a></li>
+    <li><a href="https://github.com/Joshua9949/base-closest-second">Repo ↗</a></li>
+    <li><a href="https://sepolia.basescan.org/address/0x155034772197e6af54f823fbc6a4fd7431cd7b30">Contract ↗</a></li>
+  </ul>
+</article>
+
+<article class="card">
+  <span class="tag">Base · x402 Agents</span>
+  <h3>Claim Rescue x402 Seller on Base</h3>
+  <p>The Rescue Scan sold to agents over x402 on Base: $0.005 USDC per read-only unclaimed-funds scan. Paid test settled on Base Sepolia with Builder Code bc_bki6omsm verified in the settlement calldata.</p>
+  <ul>
+    <li><a href="https://base-claim-rescue-x402-production.up.railway.app">Endpoint ↗</a></li>
+    <li><a href="https://github.com/Joshua9949/base-claim-rescue-x402">Repo ↗</a></li>
+    <li><a href="https://sepolia.basescan.org/tx/0x30f38f70c69580e21f8fa6dc9d67064e97c5e06fd76d85ccaf29e955282f2e22">Settlement tx ↗</a></li>
+  </ul>
+</article>
+
+<article class="card">
+  <span class="tag">Shelby · Private Beta</span>
+  <h3>Proof Vault + Evidence Locker</h3>
+  <p>One app, two wings, one Shelby bucket: a live file store for shipped-project proofs, plus a Claim Rescue Evidence Locker for read-only scan reports with expiring share links. Built on Shelby's beta S3-compatible API — no wallet connect, no signing, ever.</p>
+  <ul>
+    <li><a href="https://shelby-proof-vault.vercel.app">Live app ↗</a></li>
+    <li><a href="https://github.com/Joshua9949/shelby-proof-vault">Repo ↗</a></li>
+    <li><a href="https://x.com/Joshua_Akande17/status/2135706685100409140">Proof post ↗</a></li>
+  </ul>
+</article>
+
+<article class="card">
+  <span class="tag">Fhenix · CoFHE</span>
+  <h3>Sealed Closest Second Wins</h3>
+  <p>The time-guessing pot game with encrypted guesses on Fhenix CoFHE: guesses, target and distances stay sealed, only the leader is revealed. Deployed and played a full Duel round on Arbitrum Sepolia — winner withdrew the pot, losing guess never made public.</p>
+  <ul>
+    <li><a href="https://github.com/Joshua9949/fhenix-sealed-closest-second">Repo ↗</a></li>
+    <li><a href="https://x.com/Joshua_Akande17/status/2135739219540660725">Proof post ↗</a></li>
+  </ul>
+</article>
+
+<article class="card">
+  <span class="tag">Optimum · mump2p</span>
+  <h3>Optimum Stream Gateway + Measurement</h3>
+  <p>A stream-only Optimum mump2p gateway (v1.3.6, outbound-only) running live, measuring block arrival against a public beacon feed slot by slot — Optimum earlier on the great majority of compared slots, with the methodology and caveats published.</p>
+  <ul>
+    <li><a href="https://optimum-stream-measure-production.up.railway.app/">Live measurement ↗</a></li>
+    <li><a href="https://github.com/Joshua9949/optimum-stream-measure">Repo ↗</a></li>
   </ul>
 </article>
 

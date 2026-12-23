@@ -1,1 +1,130 @@
-{"credit":"Built by Joshua.","hosting":{"access":"web3:// via w3link gateway (3333)","chainId":11155111,"network":"Ethereum Sepolia","storage":"EthStorage FlatDirectory"},"location":"Lagos","name":"Joshua","openSource":[{"name":"0xMiden/web-sdk PR #747","url":"https://github.com/0xMiden/web-sdk/pull/747"}],"profiles":{"github":"https://github.com/Joshua9949","x":"https://x.com/Joshua_Akande17"},"projects":[{"chain":"Arc","links":{"app":"https://arc-studio-fea1f8fd6f3b4fc89ce6b4f2.vercel.app","repo":"https://github.com/Joshua9949/claim-rescue-x402","x402Seller":"https://claim-rescue-x402-production.up.railway.app"},"name":"Claim Rescue"},{"chain":"Miden testnet","links":{"claimTx":"https://testnet.midenscan.com/tx/0x63aca887ffa5696b42d3b309af7b94eddf6633f2438598cb747df66250298625","repo":"https://github.com/Joshua9949/miden-private-escrow"},"name":"Miden Private Escrow Note"},{"chain":"Miden testnet","links":{"proofTx":"https://testnet.midenscan.com/tx/0x0256414edc3b14b5324f82f10f41aea0578067baaf4471e929955e379ddd0b3f","repo":"https://github.com/Joshua9949/miden-private-multisig"},"name":"Miden Private 2-of-2 Multisig"},{"chain":"Axiom OpenVM","links":{"proofPost":"https://x.com/Joshua_Akande17/status/2135422691490386076","repo":"https://github.com/Joshua9949/openvm-closest-second-proof"},"name":"Closest Second Wins Winner Proof"},{"chain":"Lighter EVM devnet (19529)","links":{"contract":"0x0fa5081a6416d84bb3c51cd4dedbd8c8f98f81f7","proofPost":"https://x.com/Joshua_Akande17/status/2135427798601028026","repo":"https://github.com/Joshua9949/lighter-closest-second"},"name":"Closest Second Wins on Lighter"},{"chain":"LitVM LiteForge (4441)","links":{"contract":"0x38f1f6665166d5b1119ee2d8fc10ca9adff9ae7f","proofPost":"https://x.com/Joshua_Akande17/status/2135431537680437564","repo":"https://github.com/Joshua9949/litvm-closest-second"},"name":"Closest Second Wins on LitVM"},{"chain":"EthStorage Sepolia (11155111)","links":{"proofPost":"https://x.com/Joshua_Akande17/status/2135399093224542617","repo":"https://github.com/Joshua9949/ethstorage-onchain-portfolio","site":"https://0xde8caee00fc66700aa11511ed980d6d50bd8d695.3333.w3link.io/"},"name":"On-chain Portfolio"}],"role":"Builder"}
+{
+  "credit": "Built by Joshua.",
+  "hosting": {
+    "access": "web3:// via w3link gateway (3333)",
+    "chainId": 11155111,
+    "network": "Ethereum Sepolia",
+    "storage": "EthStorage FlatDirectory"
+  },
+  "location": "Lagos",
+  "name": "Joshua",
+  "openSource": [
+    {
+      "name": "0xMiden/web-sdk PR #747",
+      "url": "https://github.com/0xMiden/web-sdk/pull/747"
+    }
+  ],
+  "profiles": {
+    "github": "https://github.com/Joshua9949",
+    "x": "https://x.com/Joshua_Akande17"
+  },
+  "projects": [
+    {
+      "chain": "Arc",
+      "links": {
+        "app": "https://arc-studio-fea1f8fd6f3b4fc89ce6b4f2.vercel.app",
+        "appRepo": "https://github.com/Joshua9949/arc-claim-rescue-app",
+        "repo": "https://github.com/Joshua9949/claim-rescue-x402",
+        "x402Seller": "https://claim-rescue-x402-production.up.railway.app"
+      },
+      "name": "Claim Rescue"
+    },
+    {
+      "chain": "Miden testnet",
+      "links": {
+        "claimTx": "https://testnet.midenscan.com/tx/0x63aca887ffa5696b42d3b309af7b94eddf6633f2438598cb747df66250298625",
+        "repo": "https://github.com/Joshua9949/miden-private-escrow"
+      },
+      "name": "Miden Private Escrow Note"
+    },
+    {
+      "chain": "Miden testnet",
+      "links": {
+        "proofTx": "https://testnet.midenscan.com/tx/0x0256414edc3b14b5324f82f10f41aea0578067baaf4471e929955e379ddd0b3f",
+        "repo": "https://github.com/Joshua9949/miden-private-multisig"
+      },
+      "name": "Miden Private 2-of-2 Multisig"
+    },
+    {
+      "chain": "Axiom OpenVM",
+      "links": {
+        "proofPost": "https://x.com/Joshua_Akande17/status/2135422691490386076",
+        "repo": "https://github.com/Joshua9949/openvm-closest-second-proof"
+      },
+      "name": "Closest Second Wins Winner Proof"
+    },
+    {
+      "chain": "Lighter EVM devnet (19529)",
+      "links": {
+        "contract": "0x0fa5081a6416d84bb3c51cd4dedbd8c8f98f81f7",
+        "proofPost": "https://x.com/Joshua_Akande17/status/2135427798601028026",
+        "repo": "https://github.com/Joshua9949/lighter-closest-second"
+      },
+      "name": "Closest Second Wins on Lighter"
+    },
+    {
+      "chain": "LitVM LiteForge (4441)",
+      "links": {
+        "contract": "0x38f1f6665166d5b1119ee2d8fc10ca9adff9ae7f",
+        "proofPost": "https://x.com/Joshua_Akande17/status/2135431537680437564",
+        "repo": "https://github.com/Joshua9949/litvm-closest-second"
+      },
+      "name": "Closest Second Wins on LitVM"
+    },
+    {
+      "chain": "Base Sepolia (84532)",
+      "links": {
+        "app": "https://base-closest-second.vercel.app",
+        "contract": "https://sepolia.basescan.org/address/0x155034772197e6af54f823fbc6a4fd7431cd7b30",
+        "repo": "https://github.com/Joshua9949/base-closest-second"
+      },
+      "name": "Closest Second Wins on Base"
+    },
+    {
+      "chain": "Base Sepolia (84532)",
+      "links": {
+        "endpoint": "https://base-claim-rescue-x402-production.up.railway.app",
+        "repo": "https://github.com/Joshua9949/base-claim-rescue-x402",
+        "settlementTx": "https://sepolia.basescan.org/tx/0x30f38f70c69580e21f8fa6dc9d67064e97c5e06fd76d85ccaf29e955282f2e22"
+      },
+      "name": "Claim Rescue x402 Seller on Base"
+    },
+    {
+      "chain": "Fhenix CoFHE / Arbitrum Sepolia",
+      "links": {
+        "contract": "0x10336BFdc39D93723DEDdfc5e76FD8E3cAF5E9BF",
+        "proofPost": "https://x.com/Joshua_Akande17/status/2135739219540660725",
+        "repo": "https://github.com/Joshua9949/fhenix-sealed-closest-second",
+        "settleTx": "0x1002167e50c1c722e0846d315b4f77bff7de8cff923adf86c63ff5acde2cd105"
+      },
+      "name": "Sealed Closest Second Wins on Fhenix"
+    },
+    {
+      "chain": "Optimum mump2p (Ethereum mainnet stream, read-only)",
+      "links": {
+        "live": "https://optimum-stream-measure-production.up.railway.app/",
+        "repo": "https://github.com/Joshua9949/optimum-stream-measure"
+      },
+      "name": "Optimum Stream Gateway + Measurement"
+    },
+    {
+      "chain": "EthStorage Sepolia (11155111)",
+      "links": {
+        "proofPost": "https://x.com/Joshua_Akande17/status/2135399093224542617",
+        "repo": "https://github.com/Joshua9949/ethstorage-onchain-portfolio",
+        "site": "https://0xde8caee00fc66700aa11511ed980d6d50bd8d695.3333.w3link.io/"
+      },
+      "name": "On-chain Portfolio"
+    },
+    {
+      "chain": "Shelby private beta (S3)",
+      "links": {
+        "app": "https://shelby-proof-vault.vercel.app",
+        "proofPost": "https://x.com/Joshua_Akande17/status/2135706685100409140",
+        "repo": "https://github.com/Joshua9949/shelby-proof-vault"
+      },
+      "name": "Proof Vault + Claim Rescue Evidence Locker"
+    }
+  ],
+  "role": "Builder"
+}
