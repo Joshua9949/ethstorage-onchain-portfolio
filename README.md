@@ -8,7 +8,7 @@ A real portfolio / proof wall hosted on EthStorage and served via web3:// — no
 
 ## What's inside
 
-- `dist/index.html` — the portfolio itself (single file, inline CSS/JS, zero external assets): Claim Rescue, Miden private escrow, Miden private multisig, and an upstream Miden web-sdk PR, each with repo and on-chain proof links.
+- `dist/index.html` — the portfolio itself (single file, inline CSS/JS, zero external assets): Claim Rescue, Miden private escrow and multisig, OpenVM, Lighter, LitVM, Base, Shelby, Fhenix, Optimum, and an upstream Miden web-sdk PR, each with repo and on-chain proof links (13 cards as of 2026-12-23).
 - `dist/proofs.md` — the same proof links in plain markdown, stored in the same FlatDirectory.
 - `dist/proofs.json` — machine-readable proof list.
 - `STATE.md` — deploy record: FlatDirectory address, transaction hashes, costs, verification results.
